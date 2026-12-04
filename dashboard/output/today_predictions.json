@@ -1,24 +1,90 @@
 {
-  "generated_at": "2026-12-03T12:07:00.003572Z",
+  "generated_at": "2026-12-04T18:30:44.568421Z",
   "model_version": "v0.6-eff-safe",
   "summary": {
-    "games_count": 24
+    "games_count": 39
   },
   "todays_games": [
     {
       "time_et": "6:00 PM",
-      "matchup": "Western Illinois Leathernecks @ Indiana Hoosiers",
-      "market_spread": -37.5,
-      "model_spread": -37.5,
+      "matchup": "Brown Bears @ Bryant Bulldogs",
+      "market_spread": -2.5,
+      "model_spread": -2.5,
       "edge_pts": 0.0,
       "win_prob": 0.5,
       "confidence": 0,
       "note": "Missing ratings",
-      "book": "DraftKings"
+      "book": "BetMGM"
     },
     {
       "time_et": "6:00 PM",
-      "matchup": "Princeton Tigers @ Vermont Catamounts",
+      "matchup": "Columbia Lions @ New Haven Chargers",
+      "market_spread": 8.5,
+      "model_spread": 8.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "BetMGM"
+    },
+    {
+      "time_et": "6:00 PM",
+      "matchup": "Tennessee St Tigers @ Grambling St Tigers",
+      "market_spread": 7.5,
+      "model_spread": 7.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "BetMGM"
+    },
+    {
+      "time_et": "6:30 PM",
+      "matchup": "Mt. St. Mary's Mountaineers @ Niagara Purple Eagles",
+      "market_spread": -2.5,
+      "model_spread": -2.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "FanDuel"
+    },
+    {
+      "time_et": "7:00 PM",
+      "matchup": "Rider Broncs @ Canisius Golden Griffins",
+      "market_spread": -3.5,
+      "model_spread": -3.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "FanDuel"
+    },
+    {
+      "time_et": "7:00 PM",
+      "matchup": "Harvard Crimson @ Duke Blue Devils",
+      "market_spread": -31.5,
+      "model_spread": -31.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "FanDuel"
+    },
+    {
+      "time_et": "7:00 PM",
+      "matchup": "Manhattan Jaspers @ Fairfield Stags",
+      "market_spread": -7.5,
+      "model_spread": -7.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "FanDuel"
+    },
+    {
+      "time_et": "7:00 PM",
+      "matchup": "Lafayette Leopards @ Fairleigh Dickinson Knights",
       "market_spread": 1.5,
       "model_spread": 1.5,
       "edge_pts": 0.0,
@@ -29,9 +95,9 @@
     },
     {
       "time_et": "7:00 PM",
-      "matchup": "Binghamton Bearcats @ Le Moyne Dolphins",
-      "market_spread": -1.5,
-      "model_spread": -1.5,
+      "matchup": "Wagner Seahawks @ High Point Panthers",
+      "market_spread": -26.5,
+      "model_spread": -26.5,
       "edge_pts": 0.0,
       "win_prob": 0.5,
       "confidence": 0,
@@ -40,20 +106,9 @@
     },
     {
       "time_et": "7:00 PM",
-      "matchup": "Coppin St Eagles @ VCU Rams",
-      "market_spread": -31.5,
-      "model_spread": -31.5,
-      "edge_pts": 0.0,
-      "win_prob": 0.5,
-      "confidence": 0,
-      "note": "Missing ratings",
-      "book": "BetMGM"
-    },
-    {
-      "time_et": "7:00 PM",
-      "matchup": "James Madison Dukes @ Elon Phoenix",
-      "market_spread": 2.5,
-      "model_spread": 2.5,
+      "matchup": "UConn Huskies @ Illinois Fighting Illini",
+      "market_spread": -4.5,
+      "model_spread": -4.5,
       "edge_pts": 0.0,
       "win_prob": 0.5,
       "confidence": 0,
@@ -62,18 +117,29 @@
     },
     {
       "time_et": "7:00 PM",
-      "matchup": "South Dakota Coyotes @ North Florida Ospreys",
-      "market_spread": -1.5,
-      "model_spread": -1.5,
+      "matchup": "Quinnipiac Bobcats @ Iona Gaels",
+      "market_spread": -3.5,
+      "model_spread": -3.5,
       "edge_pts": 0.0,
       "win_prob": 0.5,
       "confidence": 0,
       "note": "Missing ratings",
-      "book": "BetMGM"
+      "book": "FanDuel"
     },
     {
-      "time_et": "7:30 PM",
-      "matchup": "Northern Illinois Huskies @ Green Bay Phoenix",
+      "time_et": "7:00 PM",
+      "matchup": "Kansas St Wildcats @ Seton Hall Pirates",
+      "market_spread": -6.5,
+      "model_spread": -6.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "FanDuel"
+    },
+    {
+      "time_et": "7:00 PM",
+      "matchup": "Sacred Heart Pioneers @ Marist Red Foxes",
       "market_spread": -2.5,
       "model_spread": -2.5,
       "edge_pts": 0.0,
@@ -83,32 +149,10 @@
       "book": "FanDuel"
     },
     {
-      "time_et": "8:00 PM",
-      "matchup": "Missouri St Bears @ Arkansas St Red Wolves",
-      "market_spread": -10.5,
-      "model_spread": -10.5,
-      "edge_pts": 0.0,
-      "win_prob": 0.5,
-      "confidence": 0,
-      "note": "Missing ratings",
-      "book": "DraftKings"
-    },
-    {
-      "time_et": "8:00 PM",
-      "matchup": "Grambling St Tigers @ Howard Bison",
-      "market_spread": -9.5,
-      "model_spread": -9.5,
-      "edge_pts": 0.0,
-      "win_prob": 0.5,
-      "confidence": 0,
-      "note": "Missing ratings",
-      "book": "BetMGM"
-    },
-    {
-      "time_et": "8:00 PM",
-      "matchup": "Idaho Vandals @ N Colorado Bears",
-      "market_spread": -1.5,
-      "model_spread": -1.5,
+      "time_et": "7:00 PM",
+      "matchup": "Merrimack Warriors @ Siena Saints",
+      "market_spread": -4.5,
+      "model_spread": -4.5,
       "edge_pts": 0.0,
       "win_prob": 0.5,
       "confidence": 0,
@@ -117,7 +161,84 @@
     },
     {
       "time_et": "8:00 PM",
-      "matchup": "Wright St Raiders @ Milwaukee Panthers",
+      "matchup": "Bradley Braves @ North Texas Mean Green",
+      "market_spread": -8.5,
+      "model_spread": -8.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "FanDuel"
+    },
+    {
+      "time_et": "8:00 PM",
+      "matchup": "Sam Houston St Bearkats @ Rice Owls",
+      "market_spread": 1.5,
+      "model_spread": 1.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "FanDuel"
+    },
+    {
+      "time_et": "8:30 PM",
+      "matchup": "Florida A&M Rattlers @ Norfolk St Spartans",
+      "market_spread": -7.5,
+      "model_spread": -7.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "10:00 PM",
+      "matchup": "Hawai'i Rainbow Warriors @ Loyola Marymount Lions",
+      "market_spread": -2.5,
+      "model_spread": -2.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "FanDuel"
+    },
+    {
+      "time_et": "12:00 PM",
+      "matchup": "Arizona St Sun Devils @ Oklahoma Sooners",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "12:00 PM",
+      "matchup": "Arizona Wildcats @ St. John's Red Storm",
+      "market_spread": -2.5,
+      "model_spread": -2.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "12:00 PM",
+      "matchup": "Dayton Flyers @ Florida St Seminoles",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "12:00 PM",
+      "matchup": "Louisville Cardinals @ Michigan Wolverines",
       "market_spread": 3.5,
       "model_spread": 3.5,
       "edge_pts": 0.0,
@@ -127,41 +248,19 @@
       "book": "DraftKings"
     },
     {
-      "time_et": "8:00 PM",
-      "matchup": "Montana Grizzlies @ Northern Arizona Lumberjacks",
-      "market_spread": -2.5,
-      "model_spread": -2.5,
-      "edge_pts": 0.0,
+      "time_et": "12:00 PM",
+      "matchup": "Providence Friars @ Rhode Island Rams",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
       "win_prob": 0.5,
       "confidence": 0,
       "note": "Missing ratings",
-      "book": "DraftKings"
+      "book": ""
     },
     {
-      "time_et": "8:00 PM",
-      "matchup": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
-      "market_spread": 1.5,
-      "model_spread": 1.5,
-      "edge_pts": 0.0,
-      "win_prob": 0.5,
-      "confidence": 0,
-      "note": "Missing ratings",
-      "book": "BetMGM"
-    },
-    {
-      "time_et": "8:00 PM",
-      "matchup": "UC Davis Aggies @ North Dakota St Bison",
-      "market_spread": -4.5,
-      "model_spread": -4.5,
-      "edge_pts": 0.0,
-      "win_prob": 0.5,
-      "confidence": 0,
-      "note": "Missing ratings",
-      "book": "DraftKings"
-    },
-    {
-      "time_et": "8:00 PM",
-      "matchup": "Washington St Cougars @ Southern Illinois Salukis",
+      "time_et": "1:00 PM",
+      "matchup": "Nebraska Cornhuskers @ Creighton Bluejays",
       "market_spread": 1.5,
       "model_spread": 1.5,
       "edge_pts": 0.0,
@@ -171,41 +270,129 @@
       "book": "DraftKings"
     },
     {
-      "time_et": "8:30 PM",
-      "matchup": "Idaho State Bengals @ Southern Utah Thunderbirds",
-      "market_spread": -2.5,
-      "model_spread": -2.5,
-      "edge_pts": 0.0,
+      "time_et": "2:00 PM",
+      "matchup": "Wisconsin Badgers @ Marquette Golden Eagles",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
       "win_prob": 0.5,
       "confidence": 0,
       "note": "Missing ratings",
-      "book": "FanDuel"
+      "book": ""
     },
     {
-      "time_et": "9:00 PM",
-      "matchup": "Weber State Wildcats @ Utah Tech Trailblazers",
-      "market_spread": -5.5,
-      "model_spread": -5.5,
-      "edge_pts": 0.0,
+      "time_et": "2:00 PM",
+      "matchup": "TCU Horned Frogs @ Notre Dame Fighting Irish",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
       "win_prob": 0.5,
       "confidence": 0,
       "note": "Missing ratings",
-      "book": "DraftKings"
+      "book": ""
     },
     {
-      "time_et": "9:30 PM",
-      "matchup": "UC Santa Barbara Gauchos @ CSU Bakersfield Roadrunners",
-      "market_spread": 10.5,
-      "model_spread": 10.5,
-      "edge_pts": 0.0,
+      "time_et": "3:00 PM",
+      "matchup": "Washington Huskies @ Utah Utes",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
       "win_prob": 0.5,
       "confidence": 0,
       "note": "Missing ratings",
-      "book": "DraftKings"
+      "book": ""
     },
     {
-      "time_et": "10:00 PM",
-      "matchup": "Sacramento St Hornets @ CSU Fullerton Titans",
+      "time_et": "3:15 PM",
+      "matchup": "Saint Mary's Gaels @ Oklahoma St Cowboys",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "4:00 PM",
+      "matchup": "USC Trojans @ Oregon Ducks",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "4:30 PM",
+      "matchup": "UNLV Rebels @ San Diego St Aztecs",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "4:30 PM",
+      "matchup": "Virginia Tech Hokies @ West Virginia Mountaineers",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "5:30 PM",
+      "matchup": "Texas State Bobcats @ Houston Cougars",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "7:00 PM",
+      "matchup": "Boise State Broncos @ Wichita St Shockers",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "8:00 PM",
+      "matchup": "Xavier Musketeers @ Cincinnati Bearcats",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "8:00 PM",
+      "matchup": "Santa Clara Broncos @ Grand Canyon Antelopes",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "8:00 PM",
+      "matchup": "Purdue Boilermakers @ Iowa State Cyclones",
       "market_spread": -6.5,
       "model_spread": -6.5,
       "edge_pts": 0.0,
@@ -215,59 +402,37 @@
       "book": "DraftKings"
     },
     {
+      "time_et": "9:00 PM",
+      "matchup": "Seattle Redhawks @ San Jos\u00e9 St Spartans",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
       "time_et": "10:00 PM",
-      "matchup": "Cal Poly Mustangs @ CSU Northridge Matadors",
-      "market_spread": -4.5,
-      "model_spread": -4.5,
+      "matchup": "Colorado St Rams @ Colorado Buffaloes",
+      "market_spread": null,
+      "model_spread": null,
+      "edge_pts": null,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": ""
+    },
+    {
+      "time_et": "11:30 PM",
+      "matchup": "Gonzaga Bulldogs @ UCLA Bruins",
+      "market_spread": -1.5,
+      "model_spread": -1.5,
       "edge_pts": 0.0,
       "win_prob": 0.5,
       "confidence": 0,
       "note": "Missing ratings",
       "book": "DraftKings"
-    },
-    {
-      "time_et": "10:00 PM",
-      "matchup": "Eastern Washington Eagles @ Portland St Vikings",
-      "market_spread": -5.5,
-      "model_spread": -5.5,
-      "edge_pts": 0.0,
-      "win_prob": 0.5,
-      "confidence": 0,
-      "note": "Missing ratings",
-      "book": "DraftKings"
-    },
-    {
-      "time_et": "10:00 PM",
-      "matchup": "Utah Valley Wolverines @ Long Beach St 49ers",
-      "market_spread": 6.5,
-      "model_spread": 6.5,
-      "edge_pts": 0.0,
-      "win_prob": 0.5,
-      "confidence": 0,
-      "note": "Missing ratings",
-      "book": "DraftKings"
-    },
-    {
-      "time_et": "10:00 PM",
-      "matchup": "UC Riverside Highlanders @ UC Irvine Anteaters",
-      "market_spread": -10.5,
-      "model_spread": -10.5,
-      "edge_pts": 0.0,
-      "win_prob": 0.5,
-      "confidence": 0,
-      "note": "Missing ratings",
-      "book": "FanDuel"
-    },
-    {
-      "time_et": "10:30 PM",
-      "matchup": "Cal Baptist Lancers @ UC San Diego Tritons",
-      "market_spread": -12.5,
-      "model_spread": -12.5,
-      "edge_pts": 0.0,
-      "win_prob": 0.5,
-      "confidence": 0,
-      "note": "Missing ratings",
-      "book": "FanDuel"
     }
   ]
 }
