@@ -1,31 +1,130 @@
 {
-  "generated_at": "2026-12-26T15:57:13.765431Z",
+  "generated_at": "2026-12-27T16:42:29.358119Z",
   "model_version": "v0.6-eff-safe",
   "summary": {
-    "games_count": 2
+    "games_count": 11
   },
   "todays_games": [
     {
-      "time_et": "4:57 PM",
-      "matchup": "Team B @ Team A",
-      "market_spread": -3.5,
-      "model_spread": -3.5,
+      "time_et": "5:00 PM",
+      "matchup": "Charleston Southern Buccaneers @ Old Dominion Monarchs",
+      "market_spread": -13.5,
+      "model_spread": -13.5,
       "edge_pts": 0.0,
       "win_prob": 0.5,
       "confidence": 0,
       "note": "Missing ratings",
-      "book": "sample"
+      "book": "DraftKings"
     },
     {
-      "time_et": "6:57 PM",
-      "matchup": "Team D @ Team C",
-      "market_spread": 6.0,
-      "model_spread": 6.0,
+      "time_et": "7:00 PM",
+      "matchup": "Gardner-Webb Bulldogs @ Kentucky Wildcats",
+      "market_spread": -30.5,
+      "model_spread": -30.5,
       "edge_pts": 0.0,
       "win_prob": 0.5,
       "confidence": 0,
       "note": "Missing ratings",
-      "book": "sample"
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "7:00 PM",
+      "matchup": "Jackson St Tigers @ Ole Miss Rebels",
+      "market_spread": -34.5,
+      "model_spread": -34.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "7:30 PM",
+      "matchup": "Campbell Fighting Camels @ Mississippi St Bulldogs",
+      "market_spread": -16.5,
+      "model_spread": -16.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "7:30 PM",
+      "matchup": "Stetson Hatters @ Central Arkansas Bears",
+      "market_spread": -13.5,
+      "model_spread": -13.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "7:30 PM",
+      "matchup": "Miss Valley St Delta Devils @ Texas Tech Red Raiders",
+      "market_spread": -36.5,
+      "model_spread": -36.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "8:00 PM",
+      "matchup": "Washington St Cougars @ LSU Tigers",
+      "market_spread": -20.5,
+      "model_spread": -20.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "8:00 PM",
+      "matchup": "UL Monroe Warhawks @ Oklahoma Sooners",
+      "market_spread": -26.5,
+      "model_spread": -26.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "8:00 PM",
+      "matchup": "West Florida Argonauts @ Tarleton State Texans",
+      "market_spread": -7.5,
+      "model_spread": -7.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "9:00 PM",
+      "matchup": "Incarnate Word Cardinals @ Arizona Wildcats",
+      "market_spread": -36.5,
+      "model_spread": -36.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
+    },
+    {
+      "time_et": "10:00 PM",
+      "matchup": "Cornell Big Red @ Washington Huskies",
+      "market_spread": -14.5,
+      "model_spread": -14.5,
+      "edge_pts": 0.0,
+      "win_prob": 0.5,
+      "confidence": 0,
+      "note": "Missing ratings",
+      "book": "DraftKings"
     }
   ]
 }
